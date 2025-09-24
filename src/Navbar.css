@@ -1,0 +1,55 @@
+
+body {
+  padding-top: 90px;  /* Adjust according to navbar height */
+}
+/* Glass effect background */
+.custom-navbar {
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  margin: 10px;
+  padding: 10px 20px;
+  margin-bottom: 150px;
+}
+
+/* Nav link styling */
+.nav-link {
+  position: relative;
+  font-size: 1.5rem;   /* Increased font size */
+  font-weight: 500;
+  color: #333 !important;
+  padding: 8px 15px;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background: #0d6efd;
+  transition: width 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Active link styling */
+.active-link {
+  color: #0d6efd !important;
+  font-weight: 700;
+}
+
+.active-link::after {
+  width: 100%;
+}
+
